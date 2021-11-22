@@ -5,7 +5,7 @@
 **Mechanics**
 
 <details>
-<summary>Compatibility</summary>
+<summary>**Compatibility**</summary>
 
 
 * [[Manic|Manic Compat]]
