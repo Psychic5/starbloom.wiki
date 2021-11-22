@@ -4,8 +4,8 @@
 
 **Mechanics**
 
-</details>
 <details>
+<summary>Compatibility</summary>
 
 
 * [[Manic|Manic Compat]]
